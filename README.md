@@ -1,4 +1,4 @@
-# Yii2 Experiência Local Lite
+# YII Experiência Local Lite
 
 Mini plataforma com **Eventos** (bloqueio + motivo + notificação) e **Banners** (impressões e cliques por cliente via header `X-Client-ID`).
 
@@ -16,4 +16,4 @@ Acesse: `http://localhost:8081`
 - `POST /api/v1/banners/{id}/impression` (Header: `X-Client-ID`)
 - `POST /api/v1/banners/{id}/click` (Header: `X-Client-ID`)
 
-> Observação: O projeto é um esqueleto leve para portfólio. O Docker executará `composer install` para baixar o Yii2.
+> Observação: O projeto é um esqueleto leve para portfólio contendo somente os arquivos necessários para Backend. O Docker executará `composer install` para baixar o YII.
